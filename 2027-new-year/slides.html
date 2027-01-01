@@ -41,16 +41,45 @@ td:last-child{color:var(--ink);font-weight:800;font-size:48px}
 .sum{margin-top:64px}
 .sum td{padding:29px 0}
 .sum td:last-child{font-size:52px}
+/* 장면 배경: art/make.py로 만든 그림. 출처는 그림 아래 땅 위에 놓는다 */
+.scene{padding-bottom:48px}
+.scene .viz{margin:36px 0 0}
+.scene .src{margin-top:auto;border:0;padding:0;color:#e4e9f5}
+.scene .big{margin-top:30px;margin-bottom:20px}
+.night,.bus,.homes{--ink:#fff;--soft:#cdd6ea;--line:#ffffff40;--red:#ffd24a;color:#fff}
+.night::before{background:#d91f2b}.bus::before{background:#f2c14e}.homes::before{background:#ffcf6b}
+.sunrise{background:url(art/sunrise.svg)}
+.sunrise .one{font-size:560px;line-height:592px;height:592px;color:#fff}
+.sunrise h1{color:#fff}.sunrise p{color:#ffd9c2}
+.street{background:url(art/street.svg);--line:#c9973a;--soft:#5c4a1e;--red:#b81420}
+.night{background:url(art/night.svg)}
+.hospital{background:url(art/hospital.svg)}
+.hospital .src{color:#3e4c6b}
+.bus{background:url(art/bus.svg)}
+.homes{background:url(art/homes.svg)}
+.night .viz{margin-top:auto;margin-bottom:22px}
+.night .steps{height:380px}
+.night .steps div{color:#16264a;font-weight:800;padding-top:10px;background:linear-gradient(#aebfe6,#aebfe6) 0 0/100% 54px no-repeat,repeating-linear-gradient(90deg,#aebfe6 0 4%,transparent 4% 21%,#aebfe6 21% 25%),repeating-linear-gradient(#aebfe6 0 18px,#5f7cc0 18px 40px)}
+.night .steps .now{color:#16264a;background:linear-gradient(#ffd24a,#ffd24a) 0 0/100% 54px no-repeat,repeating-linear-gradient(90deg,#ffd24a 0 4%,transparent 4% 21%,#ffd24a 21% 25%),repeating-linear-gradient(#ffd24a 0 18px,#fff6d6 18px 40px)}
+.bus .bar{margin-top:14px}
+.bus .bar i{height:60px;line-height:60px;background:#f2c14e;color:#1c2b20}
+.bus .bar.old i{background:#8fab95}
+.rays{background:url(art/rays.svg)}
+.rays::before{background:#16264a}
+.rays h2{color:#fff}
+.rays .sum{background:#f4f6f3;border-collapse:separate;border-spacing:0;padding:28px 40px 12px;margin-top:44px}
+.rays .sum td{padding:27px 0}
+.rays .src{color:#fff;border:0}
 </style></head><body>
 
-<section class="s red cover">
+<section class="s red cover scene sunrise">
   <div class="date"><span>2027년 1월</span><span>금요일</span></div>
   <div class="one">1</div>
   <h1>오늘부터<br>달라지는 숫자들</h1>
   <p>최저임금, 국민연금, 건강보험, 군 복무, 생계급여</p>
 </section>
 
-<section class="s">
+<section class="s scene street">
   <h2>최저임금, 시간당</h2>
   <div class="big" style="font-size:250px">10,700<small>원</small></div>
   <p class="lead">작년보다 <b>380원(3.7%)</b> 올랐어요.<br>업종에 상관없이 모든 사업장에 똑같이 적용돼요.</p>
@@ -60,7 +89,7 @@ td:last-child{color:var(--ink);font-weight:800;font-size:48px}
   <p class="src">월급은 주 40시간, 월 209시간 기준(세전)<br>자료: 고용노동부 고시(2026.8.5.)</p>
 </section>
 
-<section class="s">
+<section class="s scene night">
   <h2>국민연금 보험료율</h2>
   <div class="big">10<small>%</small></div>
   <p class="lead">9.5%에서 0.5%포인트 올랐어요. 월 소득 300만원 직장인이면 <b>매달 7,500원</b>을 더 내요.</p>
@@ -70,7 +99,7 @@ td:last-child{color:var(--ink);font-weight:800;font-size:48px}
   <p class="src">직장가입자는 회사와 절반씩 부담(본인 5%)<br>자료: 보건복지부, 국민연금공단</p>
 </section>
 
-<section class="s">
+<section class="s scene hospital">
   <h2>건강보험료율은 그대로</h2>
   <div class="big">7.19<small>%</small></div>
   <p class="lead">2027년 건강보험료율은 <b>동결</b>됐어요.<br>월급이 같다면 건강보험료도 작년과 같아요.</p>
@@ -79,7 +108,7 @@ td:last-child{color:var(--ink);font-weight:800;font-size:48px}
   <p class="src">장기요양보험료는 별도. 직장가입자는 회사와 절반씩 부담(본인 3.595%)<br>자료: 보건복지부 건강보험정책심의위원회(2026.9.8.)</p>
 </section>
 
-<section class="s">
+<section class="s scene bus">
   <h2>군 복무, 국민연금 인정 기간</h2>
   <div class="big" style="font-size:220px;letter-spacing:-.01em">복무 전체</div>
   <p class="lead">최대 12개월이던 가입 인정 기간이 실제 복무한 기간 전부로 늘어요. <b>올해 1월 1일 이후 전역자</b>부터예요.</p>
@@ -91,7 +120,7 @@ td:last-child{color:var(--ink);font-weight:800;font-size:48px}
   <p class="src">자료: 뉴스1, 경향신문 보도 종합</p>
 </section>
 
-<section class="s">
+<section class="s scene homes">
   <h2>생계급여 기준, 4인 가구 월</h2>
   <div class="big" style="font-size:250px">221.7<small>만원</small></div>
   <p class="lead">기준 중위소득이 <b>역대 최대폭인 6.7%</b> 오르면서 생계급여를 받을 수 있는 소득 기준도 함께 올랐어요.</p>
@@ -101,7 +130,7 @@ td:last-child{color:var(--ink);font-weight:800;font-size:48px}
   <p class="src">기준액에서 소득인정액을 뺀 만큼 지급<br>자료: 보건복지부 중앙생활보장위원회(2026.7.28.)</p>
 </section>
 
-<section class="s red">
+<section class="s red rays">
   <h2>저장해 두고<br>1월 월급날 확인하세요</h2>
   <table class="sum"><tr><th></th><th>2026년</th><th>2027년</th></tr>
   <tr><td>최저임금</td><td>10,320원</td><td>10,700원</td></tr>
