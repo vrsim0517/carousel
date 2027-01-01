@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>1월 1일 오늘의 뉴스 5</title>
+<link rel="stylesheet" href="../.claude/skills/news-carousel/base.css">
+<style>
+/* 목록형: 초록 표지, 연두 본문. 아래쪽 칸이 몇 번째인지 보여 준다 */
+:root{--bg:#dcefd6;--ink:#0d3b2e;--soft:#466b5d;--key:#0d3b2e}
+.dark{--bg:#0d3b2e;--ink:#eaf7e4;--soft:#a5c9b4}
+.cnt{font-size:620px;font-weight:900;line-height:.8;letter-spacing:-.05em;margin:30px 0 0 -20px;color:#9be37f}
+h1{font-size:112px;font-weight:850;line-height:1.15;letter-spacing:-.04em;margin-top:auto}
+.sub{font-size:40px;color:var(--soft);margin-top:28px}
+.n{font-size:250px;font-weight:900;line-height:.85;letter-spacing:-.05em}
+h2{font-size:84px;font-weight:800;line-height:1.22;letter-spacing:-.035em;margin-top:70px}
+.body{font-size:46px;line-height:1.55;font-weight:500;margin-top:36px}
+.src{margin-bottom:34px}
+.pos{display:flex;gap:12px}
+.pos i{flex:1;height:16px;background:#b3d3ad}
+.pos .on{background:var(--key)}
+ol{list-style:none;margin-top:60px;font-size:50px;font-weight:650}
+ol li{display:grid;grid-template-columns:90px 1fr;padding:32px 0;border-top:2px solid #2f5d4d}
+ol b{color:#9be37f;font-weight:850}
+/* 카드별 장면과 색. 그림은 art/make.py */
+.n{font-size:210px}
+h2{margin-top:44px}
+.body{text-wrap:balance}
+.pos i{background:#ffffff59}
+.pos .on{background:#fff}
+.cover{background:url(art/cover.svg) center}
+.table{background:url(art/table.svg) center}
+.cold{background:url(art/cold.svg) center;--ink:#0f3550;--soft:#3d5a6e}
+.cold .pos i{background:#c5dfee}.cold .pos .on{background:#0f3550}
+.gas{background:url(art/gas.svg) center;--ink:#3a2208;--soft:#ffe6b8}
+.address{background:url(art/address.svg) center;--ink:#2c1f5e;--soft:#ddd4f7}
+.newyork{background:url(art/newyork.svg) center;--ink:#fff;--soft:#c3cdf0}
+.sunrise{background:url(art/sunrise.svg) center;--ink:#3b1830;--soft:#ffd5c2}
+</style></head><body>
+
+<section class="s dark cover">
+  <div class="cnt">5</div>
+  <h1>1월 1일<br>오늘의 뉴스</h1>
+  <p class="sub">한파, 휘발유, 신년사, 뉴욕증시, 해맞이</p>
+</section>
+
+<section class="s cold"><div class="n">1</div>
+  <h2>새해 첫날부터<br>강추위</h2>
+  <p class="body">서울 아침 기온이 영하 14도까지 떨어진다고 예보됐어요.<br>낮에도 영하 8도, 주말 낮에도 영하권이에요.</p>
+  <p class="src">자료: 기상청 예보, 언론 보도(2027.1.1.)</p>
+  <div class="pos"><i class="on"></i><i></i><i></i><i></i><i></i></div></section>
+
+<section class="s gas"><div class="n">2</div>
+  <h2>휘발유 최고가격제<br>10개월 만에 해제</h2>
+  <p class="body">정유사가 주유소에 넘기는 가격의<br>상한이 사라졌어요. 경유 1,713원,<br>등유 1,320원 상한은 그대로예요.</p>
+  <p class="src">리터당 공급가격 기준. 자료: 산업통상부(2027.1.1. 시행)</p>
+  <div class="pos"><i></i><i class="on"></i><i></i><i></i><i></i></div></section>
+
+<section class="s address"><div class="n">3</div>
+  <h2>대통령 신년사<br>“양극화 완화”에 집중</h2>
+  <p class="body">이재명 대통령이 양극화 완화를 가장 앞세웠어요. 주거, 일자리, 서민금융을 3대 민생 과제로 꼽았어요.</p>
+  <p class="src">자료: 2027년 대통령 신년사, 언론 보도(2027.1.1.)</p>
+  <div class="pos"><i></i><i></i><i class="on"></i><i></i><i></i></div></section>
+
+<section class="s newyork"><div class="n">4</div>
+  <h2>뉴욕증시, 나흘 연속<br>내리며 한 해 마감</h2>
+  <p class="body">S&amp;P500이 마지막 날 0.9% 내렸어요. 1년 동안은 6.1% 올랐지만 2022년 이후 가장 부진한 성적이에요.</p>
+  <p class="src">현지시간 2026년 12월 31일 종가 기준. 자료: 언론 보도 종합</p>
+  <div class="pos"><i></i><i></i><i></i><i class="on"></i><i></i></div></section>
+
+<section class="s sunrise"><div class="n">5</div>
+  <h2>강릉 해맞이에<br>36만 명</h2>
+  <p class="body">한파에도 경포에 14만 명, 주문진에 10만 명, 정동진에 6만 명이 모여 새해 첫 해를 맞았어요.</p>
+  <p class="src">자료: 강릉시 집계, 언론 보도(2027.1.1.)</p>
+  <div class="pos"><i></i><i></i><i></i><i></i><i class="on"></i></div></section>
+
+<section class="s dark table">
+  <h2 style="margin-top:0">한 장으로 다시 보기</h2>
+  <ol><li><b>1</b>서울 아침 영하 14도 강추위</li><li><b>2</b>휘발유 최고가격제 해제</li><li><b>3</b>대통령 신년사, 양극화 완화 강조</li><li><b>4</b>뉴욕증시 나흘 연속 하락</li><li><b>5</b>강릉 해맞이 36만 명</li></ol>
+  <p class="src" style="margin-bottom:0">2027년 1월 1일 보도 기준</p>
+</section>
+</body></html>
