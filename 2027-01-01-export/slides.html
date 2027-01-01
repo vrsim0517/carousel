@@ -14,52 +14,59 @@ h2{font-size:92px;font-weight:800;line-height:1.24;letter-spacing:-.03em}
 .time{margin-top:64px;font-size:52px;line-height:1.45}
 .time div{display:grid;grid-template-columns:230px 1fr;padding:48px 0;border-top:2px solid #363a42}
 .time b{color:var(--key);font-weight:750}
-.huge{font-size:290px;font-weight:880;line-height:1.02;letter-spacing:-.055em;color:var(--key);margin:70px 0 0 -12px;white-space:nowrap}
+.huge{font-size:290px;font-weight:880;line-height:1.02;letter-spacing:-.055em;color:var(--key);margin:36px 0 0 -12px;white-space:nowrap}
 .huge small{display:block;font-size:150px;letter-spacing:-.04em;margin-left:10px}
-.share{display:flex;height:190px;margin-top:80px;font-size:44px;font-weight:750;line-height:1.3}
-.share div{padding:34px 30px;background:#363a42}
-.share div:first-child{width:44.8%;background:var(--key);color:#111}
-.share div:last-child{flex:1}
-.time.y div{padding:36px 0}
-.time.y b{color:var(--soft)}
-.time.y .now,.time.y .now b{color:var(--key);font-weight:800}
+.port{background:url(art/port.svg) 0 0/2160px 1350px}
+.port.b{padding-bottom:46px;background-position:-1080px 0}
+.port .src,.port .when{color:#dfe6f7}
+.chip{background:url(art/chip.svg);--ink:#14161a;--soft:#3d3500}
+.chip .body{font-weight:600;margin-top:36px}
+.key{display:flex;justify-content:space-between;font-size:48px;font-weight:800;margin-top:430px}
+.night{background:linear-gradient(#070d1f,#14295c)}
+.globe{background:url(art/globe.svg)}
+.globe .src{background:#070d1fd9;padding:14px 20px;align-self:flex-start;margin-left:-20px;color:#dfe6f7}
+.time.y{margin-top:56px}
+.time.y div{padding:40px 24px;border:0;margin-bottom:16px;background:linear-gradient(#2f57c4,#2f57c4) 0 0/var(--v) 100% no-repeat #ffffff12}
+.time.y .now{background-image:linear-gradient(#ffd60a,#ffd60a)}
+.time.y b{color:#fff}
+.time.y .now,.time.y .now b{color:#111;font-weight:800}
 </style></head><body>
 
-<section class="s">
+<section class="s port">
   <div class="tag">속보</div>
   <div class="huge">1조<small>1,931억 달러</small></div>
-  <h1 style="margin-top:auto">작년 수출<br>역대 최대 기록</h1>
-  <p class="when" style="margin-top:44px">2027년 1월 1일 산업통상부 발표</p>
+  <h1 style="margin-top:22px">작년 수출<br>역대 최대 기록</h1>
+  <p class="when">2027년 1월 1일 산업통상부 발표</p>
 </section>
 
-<section class="s">
+<section class="s port b">
   <h2>1년 만에 68.2% 증가</h2>
   <p class="body">2026년 수출이 1조 1,931억 달러로 집계됐습니다. 연간 수출이 <b>1조 달러를 넘은 것은 처음</b>입니다.</p>
   <p class="body">수입은 7,883억 달러로, 무역수지는 4,048억 달러 흑자입니다. 흑자 규모도 역대 최대입니다.</p>
   <p class="src">증가율은 전년 대비, 잠정치<br>자료: 산업통상부(2027.1.1.)</p>
 </section>
 
-<section class="s">
+<section class="s chip">
   <h2>반도체가 절반 가까이</h2>
-  <div class="share"><div>반도체<br>44.8%</div><div>그 외 품목<br>55.2%</div></div>
+  <div class="key"><span>반도체 44.8%</span><span>그 외 55.2%</span></div>
   <p class="body">반도체 수출은 5,342억 달러로 전년의 약 3배가 됐습니다. AI용 수요가 늘고 메모리 가격이 오른 영향입니다.</p>
-  <p class="body">반도체를 뺀 나머지 수출도 23% 늘었습니다.</p>
-  <p class="src">2026년 연간 수출액 기준, 잠정치<br>자료: 산업통상부(2027.1.1.)</p>
+  <p class="body">나머지 품목도 23% 늘었습니다.</p>
+  <p class="src">칩 한 칸은 연간 수출액의 0.8%, 잠정치<br>자료: 산업통상부(2027.1.1.)</p>
 </section>
 
-<section class="s">
+<section class="s night">
   <h2>1억에서 1조 달러까지</h2>
   <div class="time y">
-    <div><b>1964년</b><span>1억 달러 첫 달성</span></div>
-    <div><b>1995년</b><span>1,000억 달러 돌파</span></div>
-    <div><b>2011년</b><span>5,000억 달러 돌파</span></div>
-    <div><b>2025년</b><span>7,000억 달러 돌파</span></div>
-    <div class="now"><b>2026년</b><span>1조 달러 돌파</span></div>
+    <div style="--v:.01%"><b>1964년</b><span>1억 달러 첫 달성</span></div>
+    <div style="--v:8.4%"><b>1995년</b><span>1,000억 달러 돌파</span></div>
+    <div style="--v:41.9%"><b>2011년</b><span>5,000억 달러 돌파</span></div>
+    <div style="--v:58.7%"><b>2025년</b><span>7,000억 달러 돌파</span></div>
+    <div class="now" style="--v:100%"><b>2026년</b><span>1조 달러 돌파</span></div>
   </div>
-  <p class="src">연간 수출액 기준<br>자료: 산업통상부, 언론 보도 종합</p>
+  <p class="src">막대 길이는 돌파한 금액과 2026년 수출액(1조 1,931억 달러)의 비율<br>자료: 산업통상부, 언론 보도 종합</p>
 </section>
 
-<section class="s">
+<section class="s globe">
   <h2>앞으로 볼 것</h2>
   <p class="body">정부는 작년 한국의 수출 순위가 <b>세계 4위</b>에 오를 것으로 전망했습니다. 1~9월 누적 순위는 5위였습니다.</p>
   <p class="body">이번 수치는 잠정치입니다. 확정 통계는 2월에 나올 예정입니다.</p>
