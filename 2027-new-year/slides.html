@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>2027 새해, 달라지는 숫자들</title>
+<style>
+@font-face{font-family:Pretendard;src:url(fonts/PretendardVariable.woff2) format("woff2");font-weight:45 920}
+:root{--paper:#f4f6f3;--ink:#16264a;--red:#d91f2b;--soft:#55617c;--line:#c3cad3;--mute:#aeb8c8}
+*{box-sizing:border-box;margin:0}
+body{background:#8b94a3;display:flex;flex-wrap:wrap;gap:40px;padding:40px;font-family:Pretendard,sans-serif;color:var(--ink);word-break:keep-all;font-variant-numeric:tabular-nums}
+.s{width:1080px;height:1350px;background:var(--paper);position:relative;overflow:hidden;display:flex;flex-direction:column;padding:172px 80px 70px}
+/* 일력 철 */
+.s::before{content:"";position:absolute;inset:0 0 auto;height:92px;background:var(--ink)}
+.s::after{content:"";position:absolute;left:0;right:0;top:106px;border-top:5px dotted var(--mute)}
+.red::before{background:var(--red)}
+h2{font-size:66px;font-weight:800;line-height:1.25;letter-spacing:-.025em}
+.big{font-size:276px;font-weight:850;line-height:1;letter-spacing:-.05em;white-space:nowrap;margin:44px 0 26px -10px}
+.big small{font-size:92px;font-weight:750;letter-spacing:-.02em;margin-left:14px}
+.lead{font-size:42px;line-height:1.5;font-weight:500;letter-spacing:-.015em}
+.lead b,.hl{color:var(--red);font-weight:750}
+.viz{margin-top:auto;margin-bottom:50px}
+.src{font-size:25px;color:var(--soft);line-height:1.45;border-top:2px solid var(--line);padding-top:22px}
+table{width:100%;border-collapse:collapse;font-size:42px}
+th{font-size:30px;font-weight:550;color:var(--soft);text-align:right;padding-bottom:14px}
+td{border-top:2px solid var(--line);padding:24px 0;text-align:right;color:var(--soft);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+td:first-child{color:var(--ink);font-weight:650}
+td:last-child{color:var(--ink);font-weight:800;font-size:48px}
+/* 인상 단계 */
+.steps{display:flex;align-items:flex-end;gap:12px;height:330px}
+.steps div{flex:1;background:var(--mute);height:var(--h);text-align:center;font-size:28px;font-weight:650;padding-top:12px}
+.steps .now{background:var(--red);color:#fff;font-weight:800}
+.yrs{display:flex;gap:12px;font-size:28px;color:var(--soft);margin-top:12px;text-align:center}
+.yrs span{flex:1}
+/* 복무기간 */
+.bar{display:grid;grid-template-columns:230px 1fr;align-items:center;font-size:36px;font-weight:650;margin-top:20px}
+.bar i{display:block;height:70px;line-height:70px;font-style:normal;padding-left:22px;color:#fff;background:var(--red);width:var(--w);font-weight:750}
+.bar.old i{background:var(--mute);color:var(--ink)}
+/* 표지 */
+.date{display:flex;justify-content:space-between;font-size:46px;font-weight:750;color:var(--red)}
+.one{font-size:800px;font-weight:900;line-height:.74;color:var(--red);text-align:center;margin-top:64px}
+.cover h1{font-size:112px;font-weight:850;line-height:1.14;letter-spacing:-.04em;margin-top:auto}
+.cover p{font-size:40px;font-weight:550;color:var(--soft);margin-top:24px}
+.sum{margin-top:64px}
+.sum td{padding:29px 0}
+.sum td:last-child{font-size:52px}
+</style></head><body>
+
+<section class="s red cover">
+  <div class="date"><span>2027년 1월</span><span>금요일</span></div>
+  <div class="one">1</div>
+  <h1>오늘부터<br>달라지는 숫자들</h1>
+  <p>최저임금, 국민연금, 건강보험, 군 복무, 생계급여</p>
+</section>
+
+<section class="s">
+  <h2>최저임금, 시간당</h2>
+  <div class="big" style="font-size:250px">10,700<small>원</small></div>
+  <p class="lead">작년보다 <b>380원(3.7%)</b> 올랐어요.<br>업종에 상관없이 모든 사업장에 똑같이 적용돼요.</p>
+  <table class="viz"><tr><th></th><th>2026년</th><th>2027년</th></tr>
+  <tr><td>시급</td><td>10,320원</td><td>10,700원</td></tr>
+  <tr><td>월급</td><td>2,156,880원</td><td>2,236,300원</td></tr></table>
+  <p class="src">월급은 주 40시간, 월 209시간 기준(세전)<br>자료: 고용노동부 고시(2026.8.5.)</p>
+</section>
+
+<section class="s">
+  <h2>국민연금 보험료율</h2>
+  <div class="big">10<small>%</small></div>
+  <p class="lead">9.5%에서 0.5%포인트 올랐어요. 월 소득 300만원 직장인이면 <b>매달 7,500원</b>을 더 내요.</p>
+  <div class="viz"><div class="steps">
+  <div style="--h:73.1%">9.5%</div><div class="now" style="--h:76.9%">10%</div><div style="--h:80.8%">10.5%</div><div style="--h:84.6%">11%</div><div style="--h:88.5%">11.5%</div><div style="--h:92.3%">12%</div><div style="--h:96.2%">12.5%</div><div style="--h:100%">13%</div></div>
+  <div class="yrs"><span>2026</span><span class="hl">2027</span><span>2028</span><span>2029</span><span>2030</span><span>2031</span><span>2032</span><span>2033</span></div></div>
+  <p class="src">직장가입자는 회사와 절반씩 부담(본인 5%)<br>자료: 보건복지부, 국민연금공단</p>
+</section>
+
+<section class="s">
+  <h2>건강보험료율은 그대로</h2>
+  <div class="big">7.19<small>%</small></div>
+  <p class="lead">2027년 건강보험료율은 <b>동결</b>됐어요.<br>월급이 같다면 건강보험료도 작년과 같아요.</p>
+  <table class="viz"><tr><th>월급 300만원, 본인 부담</th><th>2026년</th><th>2027년</th></tr>
+  <tr><td>건강보험료</td><td>107,850원</td><td>107,850원</td></tr></table>
+  <p class="src">장기요양보험료는 별도. 직장가입자는 회사와 절반씩 부담(본인 3.595%)<br>자료: 보건복지부 건강보험정책심의위원회(2026.9.8.)</p>
+</section>
+
+<section class="s">
+  <h2>군 복무, 국민연금 인정 기간</h2>
+  <div class="big" style="font-size:220px;letter-spacing:-.01em">복무 전체</div>
+  <p class="lead">최대 12개월이던 가입 인정 기간이 실제 복무한 기간 전부로 늘어요. <b>올해 1월 1일 이후 전역자</b>부터예요.</p>
+  <div class="viz">
+  <div class="bar old"><span>작년까지</span><i style="--w:57.1%">최대 12개월</i></div>
+  <div class="bar"><span>육군·해병대</span><i style="--w:85.7%">18개월</i></div>
+  <div class="bar"><span>해군</span><i style="--w:95.2%">20개월</i></div>
+  <div class="bar"><span>공군</span><i style="--w:100%">21개월</i></div></div>
+  <p class="src">자료: 뉴스1, 경향신문 보도 종합</p>
+</section>
+
+<section class="s">
+  <h2>생계급여 기준, 4인 가구 월</h2>
+  <div class="big" style="font-size:250px">221.7<small>만원</small></div>
+  <p class="lead">기준 중위소득이 <b>역대 최대폭인 6.7%</b> 오르면서 생계급여를 받을 수 있는 소득 기준도 함께 올랐어요.</p>
+  <table class="viz"><tr><th></th><th>2026년</th><th>2027년</th></tr>
+  <tr><td>1인 가구</td><td>820,556원</td><td>875,533원</td></tr>
+  <tr><td>4인 가구</td><td>2,078,316원</td><td>2,217,563원</td></tr></table>
+  <p class="src">기준액에서 소득인정액을 뺀 만큼 지급<br>자료: 보건복지부 중앙생활보장위원회(2026.7.28.)</p>
+</section>
+
+<section class="s red">
+  <h2>저장해 두고<br>1월 월급날 확인하세요</h2>
+  <table class="sum"><tr><th></th><th>2026년</th><th>2027년</th></tr>
+  <tr><td>최저임금</td><td>10,320원</td><td>10,700원</td></tr>
+  <tr><td>국민연금</td><td>9.5%</td><td>10%</td></tr>
+  <tr><td>건강보험</td><td>7.19%</td><td>7.19%</td></tr>
+  <tr><td>군 복무 인정</td><td>최대 12개월</td><td>복무 전체</td></tr>
+  <tr><td>생계급여(4인)</td><td>207.8만원</td><td>221.7만원</td></tr></table>
+  <p class="src" style="margin-top:auto">2027년 1월 1일 기준. 개인별 금액은 국민연금공단, 국민건강보험공단, 복지로에서<br>확인하세요.</p>
+</section>
+</body></html>
