@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>인용형</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+/* 인용형: 말이 주인공. 분홍 바탕에 자주색 글자, 큰 따옴표 하나 */
+:root{--bg:#f6cfd6;--ink:#4a0d2b;--soft:#7d3f5b}
+.dark{--bg:#4a0d2b;--ink:#fbe3e7;--soft:#d3a0b2}
+.q{font-size:420px;font-weight:900;line-height:1;height:230px;margin-left:-16px}
+blockquote{font-size:124px;font-weight:800;line-height:1.28;letter-spacing:-.04em}
+blockquote.long{font-size:78px;font-weight:650;line-height:1.5;letter-spacing:-.025em}
+.who{margin-top:auto;display:flex;align-items:center;gap:32px;font-size:38px;line-height:1.4;color:var(--soft)}
+.who b{display:block;font-size:48px;color:var(--ink);font-weight:800}
+.face{width:150px;height:150px;border-radius:50%;background:#dd9fae center/cover;flex:none}
+h2{font-size:92px;font-weight:800;line-height:1.25;letter-spacing:-.03em}
+.body{font-size:60px;line-height:1.6;font-weight:480;margin-top:44px}
+</style></head><body>
+
+<section class="s">
+  <div class="q">“</div>
+  <blockquote>가장 강한<br>한마디를<br>세 줄 안으로</blockquote>
+  <!-- 얼굴 사진: style="background-image:url(face.jpg)". 사진이 없으면 .face를 지운다 -->
+  <div class="who"><div class="face"></div><p><b>말한 사람</b>직함, 말한 자리와 날짜</p></div>
+</section>
+
+<section class="s dark">
+  <h2>어떤 맥락에서 나온 말인가</h2>
+  <p class="body">어떤 질문이나 상황에서 나온 말인지 설명합니다. 앞뒤 맥락이 빠지면 뜻이 달라지는 부분을 여기서 채웁니다.</p>
+  <p class="src">자료: 기관 또는 언론사(날짜)</p>
+</section>
+
+<section class="s">
+  <div class="q">“</div>
+  <blockquote class="long">조금 더 긴 발언은 이 카드에 원문 그대로 옮깁니다. 줄인 곳은 (중략)으로 표시합니다.</blockquote>
+  <div class="who"><p><b>말한 사람</b>직함</p></div>
+</section>
+
+<section class="s dark">
+  <h2>이 말이 남긴 것</h2>
+  <p class="body">발언 이후의 반응이나 변화를 사실 위주로 씁니다. 반대 의견이 있으면 함께 소개합니다.</p>
+  <p class="src">자료: 기관 또는 언론사(날짜)</p>
+</section>
+</body></html>
