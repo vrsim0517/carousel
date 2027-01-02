@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>매거진형</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+/* 매거진형: 사진이 검정으로 이어지고, 표시 아래 굵은 가운데 정렬 제목. 강조색은 청록 하나 */
+:root{--bg:#000;--ink:#fff;--soft:#a2adb0;--key:#4fe3e0;--photo:linear-gradient(#3d474c,#3d474c)}
+/* 사진을 넣으려면 카드에 style="--photo:url(photo.jpg)" 를 쓴다 */
+.s{--h:430px;text-align:center;padding-top:400px;background:linear-gradient(#0000 40%,#000) top/100% var(--h) no-repeat,var(--photo) top/cover no-repeat}
+.s::before{content:"";position:absolute;inset:var(--h) 0 0;background:#000}
+.cover{--h:830px;padding-top:800px}
+.s>*{position:relative}
+.tag{display:flex;align-items:center;gap:32px}
+.tag::before,.tag::after{content:"";flex:1;height:5px;background:#fff}
+.tag span{background:var(--key);color:#000;font-size:36px;font-weight:900;font-style:italic;padding:8px 28px;transform:skewX(-6deg)}
+h1{font-size:104px;font-weight:900;line-height:1.14;letter-spacing:-.05em;margin-top:34px}
+h2{font-size:84px;font-weight:900;line-height:1.16;letter-spacing:-.045em;margin-top:36px}
+h1 b,h2 b,.body b{color:var(--key)}
+h1 b,h2 b{font-weight:inherit}
+.body{font-size:47px;line-height:1.5;font-weight:500;margin-top:36px;text-wrap:balance}
+.rows{margin-top:36px;text-align:left}
+.rows div{display:grid;grid-template-columns:270px 1fr;align-items:baseline;padding:22px 0;border-top:2px solid #2b3638;font-size:42px;line-height:1.36}
+.rows b{color:var(--key);font-weight:800}
+.when{font-size:34px;color:var(--soft);margin-top:auto}
+</style></head><body>
+
+<section class="s cover">
+  <div class="tag"><span>NEWS</span></div>
+  <h1><b>누가</b> 무엇을 했는지<br><b>두 줄로</b> 끝낸다</h1>
+  <p class="when">출처 매체, 0000년 0월 0일</p>
+</section>
+
+<section class="s">
+  <div class="tag"><span>NEWS</span></div>
+  <h2>무슨 일이<br><b>있었나</b></h2>
+  <p class="body">표지에서 말한 일을 세 문장 안으로 설명합니다. <b>가장 중요한 사실 하나</b>만 강조합니다.</p>
+  <p class="src">자료: 기관 또는 언론사(날짜)</p>
+</section>
+
+<section class="s">
+  <div class="tag"><span>NEWS</span></div>
+  <h2>지금까지의 <b>흐름</b></h2>
+  <div class="rows">
+    <div><b>0월 0일</b><span>첫 번째로 일어난 일</span></div>
+    <div><b>0월 0일</b><span>두 번째로 일어난 일</span></div>
+    <div><b>0월 0일</b><span>세 번째로 일어난 일</span></div>
+  </div>
+  <p class="src">자료: 기관 또는 언론사(날짜)</p>
+</section>
+
+<section class="s">
+  <div class="tag"><span>NEWS</span></div>
+  <h2><b>입장</b>은 이렇습니다</h2>
+  <div class="rows">
+    <div><b>A 이름</b><span>A의 입장을 한 줄로 요약</span></div>
+    <div><b>B 이름</b><span>B의 입장을 한 줄로 요약</span></div>
+  </div>
+  <p class="src">자료: 기관 또는 언론사(날짜)</p>
+</section>
+
+<section class="s">
+  <div class="tag"><span>NEWS</span></div>
+  <h2>그래서 <b>나에게는</b></h2>
+  <p class="body">독자에게 미치는 영향이나 다음 일정을 씁니다. <b>가장 가까운 날짜</b>를 강조합니다.</p>
+  <p class="src">0000년 0월 0일까지 나온 보도 기준</p>
+</section>
+</body></html>
