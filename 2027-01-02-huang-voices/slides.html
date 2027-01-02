@@ -7,7 +7,7 @@
 /* 사진을 넣으려면 카드에 style="--photo:url(photo.jpg)" 를 쓴다 */
 .s{--h:430px;text-align:center;padding-top:400px;background:linear-gradient(#0000 40%,#000) top/100% var(--h) no-repeat,var(--photo) top center/auto 1350px no-repeat}
 .s::before{content:"";position:absolute;inset:var(--h) 0 0;background:#000}
-.cover{--h:830px;padding-top:800px}
+.cover{--h:830px;padding-top:800px;background:linear-gradient(#0000 62%,#000) top/100% var(--h) no-repeat,var(--photo) top center/auto 1350px no-repeat}
 .s>*{position:relative}
 .tag{display:flex;align-items:center;gap:32px}
 .tag::before,.tag::after{content:"";flex:1;height:5px;background:#fff}
@@ -21,6 +21,7 @@ h1 b,h2 b{font-weight:inherit}
 .rows div{display:grid;grid-template-columns:270px 1fr;align-items:baseline;padding:22px 0;border-top:2px solid #2b3638;font-size:42px;line-height:1.36}
 .rows b{color:var(--key);font-weight:800}
 .when{font-size:34px;color:var(--soft);margin-top:auto}
+.when small{display:block;font-size:26px;margin-top:12px}
 h1{white-space:nowrap;font-size:98px}
 .q{font-size:94px;font-weight:850;line-height:1.26;letter-spacing:-.04em;margin-top:56px}
 .q b{color:var(--key);font-weight:inherit}
@@ -33,10 +34,10 @@ h1{white-space:nowrap;font-size:98px}
 .poll .no i{background:var(--key)}
 </style></head><body>
 
-<section class="s cover" style="--photo:url(art/cover.svg)">
+<section class="s cover" style="--photo:url(art/cover.jpg)">
   <div class="tag"><span>NEWS</span></div>
   <h1><b>젠슨 황</b>이 물러난 날<br>업계는 <b>뭐라고 했나</b></h1>
-  <p class="when">2026년 11월 사임 당시 반응, 그리고 그 뒤</p>
+  <p class="when">2026년 11월 사임 당시 반응, 그리고 그 뒤<br><small>사진: Peter Dasilva / © European Union, CC BY 4.0, 배경 편집</small></p>
 </section>
 
 <section class="s" style="--photo:url(art/desk.svg)">

@@ -10,4 +10,8 @@
 
 자료: 엔비디아 공시, 본인 X, 언론 보도 (발언은 번역, 일부는 요약)
 
+표지 사진: Peter Dasilva / © European Union, CC BY 4.0(creativecommons.org/licenses/by/4.0), 배경 편집
+
 #엔비디아 #젠슨황 #일론머스크 #AI #카드뉴스
+
+표지 원본: https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped)_(2024).jpg (출처 줄은 지우지 않는다)
