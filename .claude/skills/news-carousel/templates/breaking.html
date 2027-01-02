@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>속보형</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+/* 속보형: 사진 위, 검은 면 위의 큰 헤드라인. 강조색은 노랑 하나 */
+:root{--bg:#111214;--ink:#fff;--soft:#a2a7b0;--key:#ffd60a}
+.photo{position:absolute;inset:0 0 auto;height:690px;background:#3a3e46 center/cover;display:grid;place-items:center;font-size:34px;color:#c9cdd4}
+.tag{align-self:flex-start;position:relative;background:var(--key);color:#111;font-size:40px;font-weight:800;padding:12px 26px;margin-top:576px}
+h1{font-size:104px;font-weight:850;line-height:1.16;letter-spacing:-.04em;margin-top:48px}
+h2{font-size:92px;font-weight:800;line-height:1.24;letter-spacing:-.03em}
+.when{font-size:34px;color:var(--soft);margin-top:auto}
+.body{font-size:60px;line-height:1.58;font-weight:450;margin-top:48px}
+.body b{color:var(--key);font-weight:750}
+.time{margin-top:64px;font-size:52px;line-height:1.45}
+.time div{display:grid;grid-template-columns:230px 1fr;padding:48px 0;border-top:2px solid #363a42}
+.time b{color:var(--key);font-weight:750}
+</style></head><body>
+
+<section class="s">
+  <!-- 사진: style="background-image:url(photo.jpg)" 를 넣고 안의 글자를 지운다 -->
+  <div class="photo">사진 자리</div>
+  <div class="tag">속보</div>
+  <h1>핵심 사실을<br>두 줄 헤드라인으로</h1>
+  <p class="when">0월 0일 오전 0시 기준</p>
+</section>
+
+<section class="s">
+  <h2>무슨 일이 있었나</h2>
+  <p class="body">누가, 언제, 어디서, 무엇을 했는지 먼저 씁니다. <b>가장 중요한 사실 하나</b>만 색으로 강조합니다.</p>
+  <p class="body">두 번째 문단에는 확인된 배경을 씁니다. 아직 확인되지 않은 내용은 그렇다고 밝힙니다.</p>
+  <p class="src">자료: 기관 또는 언론사(날짜)</p>
+</section>
+
+<section class="s">
+  <h2>지금까지의 흐름</h2>
+  <div class="time">
+    <div><b>00:00</b><span>첫 번째 일이 일어난 시각과 내용</span></div>
+    <div><b>00:00</b><span>두 번째 일이 일어난 시각과 내용</span></div>
+    <div><b>00:00</b><span>세 번째 일이 일어난 시각과 내용</span></div>
+  </div>
+  <p class="src">자료: 기관 또는 언론사(날짜)</p>
+</section>
+
+<section class="s">
+  <h2>앞으로 볼 것</h2>
+  <p class="body">다음 일정이나 발표 예정 시각을 씁니다. <b>가장 가까운 일정</b>을 강조합니다.</p>
+  <p class="src">0월 0일 오전 0시 기준으로 작성했습니다.</p>
+</section>
+</body></html>

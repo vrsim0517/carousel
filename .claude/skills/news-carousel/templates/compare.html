@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>비교형</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+/* 비교형: 화면을 위아래로 나눈다. A는 하늘색, B는 파랑으로 끝까지 고정 */
+:root{--bg:#fff;--ink:#101c3d;--soft:#56618a;--a:#cfe3ff;--b:#1f4bff}
+.split{padding:0}
+.half{flex:1;padding:70px 80px;display:flex;flex-direction:column;justify-content:center;background:var(--a)}
+.half+.half{background:var(--b);color:#fff}
+.half h1{font-size:150px;font-weight:880;line-height:1.1;letter-spacing:-.045em}
+.half p{font-size:44px;line-height:1.45;font-weight:500;margin-top:24px}
+.half .k{font-size:44px;font-weight:700;margin:0 0 18px}
+.half .v{font-size:190px;font-weight:880;line-height:1;letter-spacing:-.05em;margin:0;white-space:nowrap}
+.v small{font-size:76px;letter-spacing:-.02em;margin-left:10px}
+h2{font-size:76px;font-weight:800;line-height:1.24;letter-spacing:-.03em}
+table{width:100%;border-collapse:collapse;margin-top:60px;font-size:42px;table-layout:fixed}
+th,td{padding:36px 28px;text-align:left;vertical-align:top;line-height:1.35}
+th{font-size:46px;font-weight:800}
+th:first-child,td:first-child{width:230px;padding-left:0;color:var(--soft);font-weight:600}
+th:nth-child(2),td:nth-child(2){background:var(--a)}
+th:nth-child(3),td:nth-child(3){background:var(--b);color:#fff}
+.pick{margin-top:56px;font-size:46px;line-height:1.5}
+.pick b{display:block;font-size:54px;font-weight:800}
+.pick div{padding:44px;background:var(--a);margin-bottom:28px}
+.pick div+div{background:var(--b);color:#fff}
+</style></head><body>
+
+<section class="s split">
+  <div class="half"><h1>A 이름</h1><p>A를 한 줄로 설명</p></div>
+  <div class="half"><h1>B 이름</h1><p>B를 한 줄로 설명</p></div>
+</section>
+
+<section class="s split">
+  <div class="half"><p class="k">A의 비교 항목</p><p class="v">000<small>단위</small></p><p>숫자의 뜻이나 조건을 한 줄로</p></div>
+  <div class="half"><p class="k">B의 비교 항목</p><p class="v">000<small>단위</small></p><p>숫자의 뜻이나 조건을 한 줄로</p></div>
+</section>
+
+<section class="s">
+  <h2>한눈에 비교</h2>
+  <table><tr><th></th><th>A 이름</th><th>B 이름</th></tr>
+  <tr><td>항목 1</td><td>내용</td><td>내용</td></tr>
+  <tr><td>항목 2</td><td>내용</td><td>내용</td></tr>
+  <tr><td>항목 3</td><td>내용</td><td>내용</td></tr>
+  <tr><td>항목 4</td><td>내용</td><td>내용</td></tr></table>
+  <p class="src">같은 기준과 같은 시점으로 비교했는지 적습니다.<br>자료: 기관 또는 언론사(날짜)</p>
+</section>
+
+<section class="s">
+  <h2>그래서 나에게는?</h2>
+  <div class="pick">
+    <div><b>A가 맞는 경우</b>어떤 상황의 사람인지 구체적으로</div>
+    <div><b>B가 맞는 경우</b>어떤 상황의 사람인지 구체적으로</div>
+  </div>
+  <p class="src">자료: 기관 또는 언론사(날짜)</p>
+</section>
+</body></html>

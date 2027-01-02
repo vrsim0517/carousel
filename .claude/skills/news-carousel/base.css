@@ -1,0 +1,6 @@
+/* 다섯 템플릿 공용: 폰트, 카드 크기, 출처 줄 */
+@font-face{font-family:Pretendard;src:url(fonts/PretendardVariable.woff2) format("woff2");font-weight:45 920}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#8b94a3;display:flex;flex-wrap:wrap;gap:40px;padding:40px;font-family:Pretendard,sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;padding:80px;background:var(--bg);color:var(--ink)}
+.src{font-size:25px;line-height:1.45;color:var(--soft);margin-top:auto}
